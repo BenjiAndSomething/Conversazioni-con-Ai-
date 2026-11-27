@@ -1,0 +1,6 @@
+{
+  "name": "Voxa — Assistente Vocale Gemini",
+  "description": "Assistente vocale connesso direttamente a Gemini con riconoscimento della voce, identificazione del parlante e comprensione selettiva quando viene interpellato.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
